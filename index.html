@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Розбиття ПІБ</title>
+</head>
+<body>
+
+<input type="text" id="input" placeholder="Введіть ПІБ через пробіл"><br><br>
+
+<input type="text" id="surname" placeholder="Прізвище"><br><br>
+<input type="text" id="name" placeholder="Ім'я"><br><br>
+<input type="text" id="fathername" placeholder="По батькові">
+
+<script>
+    const input = document.getElementById("input");
+
+    input.addEventListener("blur", function () {
+        const parts = input.value.trim().split(" ");
+
+        document.getElementById("surname").value = parts[0]  "";
+        document.getElementById("name").value = parts[1]  "";
+        document.getElementById("fathername").value = parts[2] || "";
+    });
+</script>
+
+</body>
+</html>
